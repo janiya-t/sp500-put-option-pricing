@@ -1,6 +1,6 @@
-# S&P 500 Put Option Pricing with Machine Learning
+# S&P 500 put option pricing with machine learning and comparison against the Black-Scholes model.
 
-This pet project compares classical option pricing with machine learning models for S&P 500 put options.
+This project estimates S&P 500 put option prices using machine learning models and compares their performance against the classical Black-Scholes pricing model.
 
 The project uses daily S&P 500 options data from Kaggle, prepares option-specific features, trains several regression models, evaluates them against market mid-prices, and compares the results with the Black-Scholes formula.
 
