@@ -24,17 +24,11 @@ The project uses daily S&P 500 options data from Kaggle, prepares option-specifi
 .
 ├── notebooks/
 │   └── full_project.ipynb
-├── reports/
-│   └── .gitkeep
-├── models/
-│   └── .gitkeep
 ├── src/
 │   └── train.py
-├── .gitignore
 ├── LICENSE
 ├── README.md
 └── requirements.txt
-```
 
 ## Dataset
 
